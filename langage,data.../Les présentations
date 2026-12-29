@@ -1,0 +1,23 @@
+- Neo4j
+  - Cypher comme langage
+- Redis
+  - 
+- CouchDB
+  - 
+- Snowflake
+  - bdd cloud, rien a installer
+  - langage sql
+  - pour analyser les donnees
+  - On utilise dans le cas ou on veut analyser les donnees sans avoir a gerer l'infrastructure
+  - warehouse c'est le groupe de serveurs qui permettent d'analyser les donnees
+- Cassandra
+  - les keyspaces ce sont des conteneurs qui regroupent des tables
+  - si c comme du sql, c'est quoi la dif avec celui-ci a part qu'il est nosql ?
+  - 
+- Bigtable
+  - c'est un annuaire de base colone 
+  - 
+- KDD
+  -
+- firestore
+  -

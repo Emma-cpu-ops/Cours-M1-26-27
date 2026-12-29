@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#CBD5E1" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="760" fill="#F1F5F9"/>
+  <text x="40" y="34" font-size="13" font-weight="700" fill="#475569" letter-spacing="0.08em">WIREFRAME 01 / 12 — PAGE D'ACCUEIL / ÉCRAN TITRE</text>
+  <text x="1240" y="34" font-size="12" fill="#64748B" text-anchor="end">In a Rush • Point d'entrée web</text>
+
+  <!-- Browser Frame -->
+  <rect x="40" y="50" width="1200" height="670" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <path d="M 40 60 Q 40 50 50 50 L 1230 50 Q 1240 50 1240 60 L 1240 92 L 40 92 Z" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+  <circle cx="68" cy="71" r="6" fill="#94A3B8"/>
+  <circle cx="88" cy="71" r="6" fill="#94A3B8"/>
+  <circle cx="108" cy="71" r="6" fill="#94A3B8"/>
+  <rect x="140" y="59" width="820" height="24" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="160" y="75" font-size="12" fill="#64748B">https://inarush-game.web.app/</text>
+
+  <rect x="42" y="94" width="1196" height="624" fill="#F8FAFC"/>
+
+  <!-- Top Navbar -->
+  <rect x="42" y="94" width="1196" height="64" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="80" y="133" font-size="22" font-weight="800" fill="#0F172A" letter-spacing="0.04em">IN A RUSH</text>
+  <text x="560" y="131" font-size="13" font-weight="600" fill="#475569">Comment jouer</text>
+  <text x="690" y="131" font-size="13" font-weight="600" fill="#475569">Classement</text>
+  <rect x="920" y="108" width="136" height="36" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+  <text x="988" y="131" font-size="13" font-weight="700" fill="#0F172A" text-anchor="middle">Se connecter</text>
+  <rect x="1070" y="108" width="136" height="36" rx="6" fill="#1E293B"/>
+  <text x="1138" y="131" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Créer un compte</text>
+
+  <!-- Hero Section -->
+  <rect x="80" y="196" width="540" height="330" rx="8" fill="none"/>
+  <rect x="80" y="206" width="210" height="28" rx="14" fill="#E2E8F0" stroke="#94A3B8"/>
+  <text x="185" y="224" font-size="11" font-weight="700" fill="#334155" text-anchor="middle">CO-OP EN LIGNE • 2 JOUEURS</text>
+
+  <text x="80" y="276" font-size="38" font-weight="800" fill="#0F172A">Gérez votre café</text>
+  <text x="80" y="320" font-size="38" font-weight="800" fill="#0F172A">avant que la file</text>
+  <text x="80" y="364" font-size="38" font-weight="800" fill="#0F172A">ne déborde !</text>
+
+  <text x="80" y="406" font-size="14" fill="#475569">Prenez les commandes, préparez cafés et pâtisseries en duo,</text>
+  <text x="80" y="426" font-size="14" fill="#475569">échangez vos rôles en direct et personnalisez votre coffee shop.</text>
+
+  <!-- Hero CTAs -->
+  <rect x="80" y="460" width="240" height="52" rx="8" fill="#1E293B"/>
+  <text x="200" y="491" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Jouer maintenant ▶</text>
+
+  <rect x="336" y="460" width="190" height="52" rx="8" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <text x="431" y="491" font-size="14" font-weight="700" fill="#0F172A" text-anchor="middle">Voir les règles</text>
+
+  <!-- Hero Visual / Animated Gameplay Preview Placeholder -->
+  <rect x="650" y="196" width="550" height="330" rx="12" fill="url(#diagHatch)" stroke="#334155" stroke-width="2"/>
+  <rect x="684" y="228" width="482" height="266" rx="8" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+  <text x="925" y="352" font-size="16" font-weight="700" fill="#334155" text-anchor="middle">[Illustration / GIF animé du café en action]</text>
+  <text x="925" y="376" font-size="12" fill="#64748B" text-anchor="middle">Barista + Serveur • Pixel Art 2D • Journée de 15 min</text>
+
+  <!-- 3 Feature Cards at Bottom -->
+  <rect x="80" y="564" width="356" height="122" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="104" y="594" font-size="14" font-weight="700" fill="#0F172A">1. Coopération à 2 joueurs</text>
+  <text x="104" y="618" font-size="12" fill="#475569">Deux rôles complémentaires (Barista &amp;</text>
+  <text x="104" y="636" font-size="12" fill="#475569">Serveur) échangeables à tout moment.</text>
+
+  <rect x="462" y="564" width="356" height="122" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="486" y="594" font-size="14" font-weight="700" fill="#0F172A">2. Course contre la montre</text>
+  <text x="486" y="618" font-size="12" fill="#475569">15 minutes par service, gestion de la</text>
+  <text x="486" y="636" font-size="12" fill="#475569">patience client et difficulté évolutive.</text>
+
+  <rect x="844" y="564" width="356" height="122" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="868" y="594" font-size="14" font-weight="700" fill="#0F172A">3. Café personnalisable</text>
+  <text x="868" y="618" font-size="12" fill="#475569">Débloquez de meilleures machines et</text>
+  <text x="868" y="636" font-size="12" fill="#475569">aménagez votre salle entre deux jours.</text>
+</svg>

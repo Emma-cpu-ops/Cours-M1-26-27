@@ -1,0 +1,39 @@
+* Un service IT: C'est ensemble des moyens techniques et humaines (logiciels, matériels, bases de données, 
+   compétences, services) mis en œuvre et gérés par une organisation pour répondre à ses besoins en matière 
+   de systèmes d'information.
+
+* Projet vs services
+ - Projet: C'est un travail temporaire avec un début et une fin, réalisé pour créer un produit ou un service.
+ - Services: C'est un travail continu, réalisé pour maintenir un produit ou un service, répétifif et non unique.
+ 
+* Build vs run
+ - Build: C'est un travail temporaire avec un début et une fin, réalisé pour créer un produit ou un service.
+ - Run: C'est un travail continu, réalisé pour maintenir un produit ou un service.
+Donc: un service est Run et un projet est Build. 
+
+* les types de gestion de projet: scrum, kanban, safe
+
+* Mini Cas Pratique - Identifier les services IT d’une entreprise​
+Contexte
+Vous arrivez dans une PME de 200 personnes (secteur assurance). Le DSI(Directeur des Systèmes d'Information) vous demande de lister les services IT(informatiques et télécoms) critiques de l’entreprise.
+ 
+Consigne : identifiez au moins 8 services IT, classez-les par criticité (critique / important / standard), et indiquez pour chacun le SLA(Service Level Agreement) que vous recommanderiez.
+ 
+- Solutions du cas pratique
+  1. Les 8 services IT 
+     - Assistance aux utilisateurs: support de niveau 1 (helpdesk)
+     - Gestion des postes de travail et équipements: gestion des postes de travail, des imprimantes, des téléphones, etc.
+     - Messagerie et collaboration: messagerie électronique, visioconférence, partage de fichiers, etc.
+     - Accès réseau et connectivité: accès Internet, VPN, Wi-Fi, etc.
+     - Serveurs et stockage: serveurs physiques et virtuels, stockage de données, etc.
+     - Bases de données: bases de données relationnelles, bases de données NoSQL, etc.
+     - Applications métier: applications spécifiques à l'entreprise, etc.
+     - Sécurité: sécurité des systèmes d'information, sécurité des données, etc.
+    
+  2. Classification par criticité 
+     - Critique: Assistance aux utilisateurs, messagerie et collaboration, accès réseau et connectivité, serveurs et stockage, bases de données, applications métier, sécurité
+     - Important: Gestion des postes de travail et équipements
+     - Standard:   
+     
+  
+ 

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1280" height="760" fill="#F1F5F9"/>
+  <text x="40" y="34" font-size="13" font-weight="700" fill="#475569" letter-spacing="0.08em">WIREFRAME 12 / 12 — CLASSEMENT &amp; HISTORIQUE DES RECORDS</text>
+  <text x="1240" y="34" font-size="12" fill="#64748B" text-anchor="end">In a Rush • Leaderboard Coop</text>
+
+  <!-- Browser Frame -->
+  <rect x="40" y="50" width="1200" height="670" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <path d="M 40 60 Q 40 50 50 50 L 1230 50 Q 1240 50 1240 60 L 1240 92 L 40 92 Z" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+  <circle cx="68" cy="71" r="6" fill="#94A3B8"/>
+  <circle cx="88" cy="71" r="6" fill="#94A3B8"/>
+  <circle cx="108" cy="71" r="6" fill="#94A3B8"/>
+  <rect x="140" y="59" width="820" height="24" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="160" y="75" font-size="12" fill="#64748B">https://inarush-game.web.app/leaderboard</text>
+
+  <rect x="42" y="94" width="1196" height="624" fill="#F8FAFC"/>
+
+  <!-- Top Header -->
+  <rect x="42" y="94" width="1196" height="60" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="64" y="107" width="140" height="34" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+  <text x="134" y="128" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">← Retour Menu</text>
+  <text x="228" y="131" font-size="18" font-weight="800" fill="#0F172A">Classement des Duos &amp; Historique</text>
+
+  <!-- Filter Pills -->
+  <rect x="760" y="106" width="444" height="36" rx="6" fill="#F1F5F9" stroke="#94A3B8"/>
+  <rect x="764" y="110" width="144" height="28" rx="4" fill="#334155"/>
+  <text x="836" y="128" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Top Mondial</text>
+  <text x="982" y="128" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Mes Amis</text>
+  <text x="1130" y="128" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Mon Historique</text>
+
+  <!-- Podium Cards (Top 3) -->
+  <rect x="64" y="176" width="368" height="118" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <rect x="80" y="192" width="38" height="38" rx="19" fill="#1E293B"/>
+  <text x="99" y="216" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">#1</text>
+  <text x="134" y="210" font-size="14" font-weight="800" fill="#0F172A">LatteMasters</text>
+  <text x="134" y="228" font-size="11" fill="#475569">Alex &amp; Sam • Journée #12</text>
+  <text x="80" y="272" font-size="22" font-weight="800" fill="#0F172A">4 620 pts</text>
+  <text x="412" y="272" font-size="12" font-weight="700" fill="#334155" text-anchor="end">98 % satisf.</text>
+
+  <rect x="456" y="176" width="368" height="118" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="472" y="192" width="38" height="38" rx="19" fill="#475569"/>
+  <text x="491" y="216" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">#2</text>
+  <text x="526" y="210" font-size="14" font-weight="800" fill="#0F172A">ExpressoTeam</text>
+  <text x="526" y="228" font-size="11" fill="#475569">Chloé &amp; Yanis • Journée #9</text>
+  <text x="472" y="272" font-size="22" font-weight="800" fill="#0F172A">4 180 pts</text>
+  <text x="804" y="272" font-size="12" font-weight="700" fill="#334155" text-anchor="end">95 % satisf.</text>
+
+  <rect x="848" y="176" width="368" height="118" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+  <rect x="864" y="192" width="38" height="38" rx="19" fill="#94A3B8"/>
+  <text x="883" y="216" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">#3</text>
+  <text x="918" y="210" font-size="14" font-weight="800" fill="#0F172A">CoffeeDuo_99</text>
+  <text x="918" y="228" font-size="11" fill="#475569">Marie &amp; Antoine • Journée #8</text>
+  <text x="864" y="272" font-size="22" font-weight="800" fill="#0F172A">3 910 pts</text>
+  <text x="1196" y="272" font-size="12" font-weight="700" fill="#334155" text-anchor="end">94 % satisf.</text>
+
+  <!-- Leaderboard Table -->
+  <rect x="64" y="314" width="1152" height="378" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <rect x="64" y="314" width="1152" height="44" rx="10" fill="#E2E8F0"/>
+  <rect x="64" y="340" width="1152" height="18" fill="#E2E8F0"/>
+
+  <text x="96" y="341" font-size="11" font-weight="800" fill="#334155">RANG</text>
+  <text x="180" y="341" font-size="11" font-weight="800" fill="#334155">CAFÉ / DUO DE JOUEURS</text>
+  <text x="580" y="341" font-size="11" font-weight="800" fill="#334155">JOURNÉE</text>
+  <text x="720" y="341" font-size="11" font-weight="800" fill="#334155">COMMANDES</text>
+  <text x="880" y="341" font-size="11" font-weight="800" fill="#334155">SATISFACTION</text>
+  <text x="1180" y="341" font-size="11" font-weight="800" fill="#334155" text-anchor="end">SCORE</text>
+
+  <!-- Row 4 -->
+  <text x="96" y="392" font-size="13" font-weight="700" fill="#475569">#4</text>
+  <text x="180" y="392" font-size="13" font-weight="700" fill="#0F172A">Café Pause — Thomas &amp; Emma</text>
+  <text x="580" y="392" font-size="12" fill="#475569">Jour #7</text>
+  <text x="720" y="392" font-size="12" fill="#475569">36 servies</text>
+  <text x="880" y="392" font-size="12" fill="#475569">92 %</text>
+  <text x="1180" y="392" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">3 420 pts</text>
+  <line x1="80" y1="414" x2="1200" y2="414" stroke="#E2E8F0"/>
+
+  <!-- Row 5 -->
+  <text x="96" y="446" font-size="13" font-weight="700" fill="#475569">#5</text>
+  <text x="180" y="446" font-size="13" font-weight="700" fill="#0F172A">Moka Rush — Lucas &amp; Inès</text>
+  <text x="580" y="446" font-size="12" fill="#475569">Jour #6</text>
+  <text x="720" y="446" font-size="12" fill="#475569">33 servies</text>
+  <text x="880" y="446" font-size="12" fill="#475569">89 %</text>
+  <text x="1180" y="446" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">3 150 pts</text>
+  <line x1="80" y1="468" x2="1200" y2="468" stroke="#E2E8F0"/>
+
+  <!-- Row 6 -->
+  <text x="96" y="500" font-size="13" font-weight="700" fill="#475569">#6</text>
+  <text x="180" y="500" font-size="13" font-weight="700" fill="#0F172A">Grain d'Or — Noah &amp; Sarah</text>
+  <text x="580" y="500" font-size="12" fill="#475569">Jour #5</text>
+  <text x="720" y="500" font-size="12" fill="#475569">31 servies</text>
+  <text x="880" y="500" font-size="12" fill="#475569">88 %</text>
+  <text x="1180" y="500" font-size="13" font-weight="800" fill="#0F172A" text-anchor="end">2 990 pts</text>
+
+  <!-- Highlighted Current User Duo Row -->
+  <rect x="76" y="534" width="1128" height="58" rx="8" fill="#FEFCE8" stroke="#1E293B" stroke-width="2"/>
+  <text x="96" y="568" font-size="13" font-weight="800" fill="#0F172A">#14</text>
+  <text x="180" y="568" font-size="13" font-weight="800" fill="#0F172A">Le Petit Grain — Barista_Karim &amp; Serveuse_Lea (VOUS)</text>
+  <text x="580" y="568" font-size="12" font-weight="700" fill="#0F172A">Jour #4</text>
+  <text x="720" y="568" font-size="12" font-weight="700" fill="#0F172A">29 servies</text>
+  <text x="880" y="568" font-size="12" font-weight="700" fill="#0F172A">91 %</text>
+  <text x="1180" y="568" font-size="14" font-weight="800" fill="#0F172A" text-anchor="end">2 840 pts</text>
+
+  <!-- Pagination -->
+  <text x="96" y="646" font-size="12" fill="#64748B">Affichage 1–10 sur 248 équipes classées</text>
+  <rect x="1030" y="624" width="76" height="32" rx="6" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="1068" y="645" font-size="12" fill="#334155" text-anchor="middle">← Préc.</text>
+  <rect x="1118" y="624" width="76" height="32" rx="6" fill="#FFFFFF" stroke="#334155"/>
+  <text x="1156" y="645" font-size="12" font-weight="700" fill="#0F172A" text-anchor="middle">Suiv. →</text>
+</svg>

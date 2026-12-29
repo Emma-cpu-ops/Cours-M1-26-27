@@ -1,0 +1,283 @@
+
+                COURS : NoSQL et différences avec SQL
+
+
+1. Introduction
+----------------
+Les bases de données servent à stocker, organiser et manipuler des informations.
+Il existe principalement deux grandes familles :
+
+- Les bases relationnelles (SQL)  SGBDR
+- Les bases non relationnelles (NoSQL) SGBDD
+
+Les bases SQL utilisent des tables reliées entre elles.
+Les bases NoSQL utilisent des structures plus flexibles.
+
+------------------------------------------------------------
+
+2. SQL : Définition
+--------------------
+SQL signifie :
+Structured Query Language
+
+Les bases SQL stockent les données dans des tables composées :
+- de lignes
+- de colonnes
+
+Exemples de SGBD SQL :
+- MySQL
+- PostgreSQL
+- Oracle
+- SQL Server
+
+Exemple de table CLIENT :
+
+| id | nom    | ville |
+|----|---------|--------|
+| 1  | Alice   | Paris |
+| 2  | Karim   | Lyon  |
+
+Exemple de requête SQL :
+
+SELECT * FROM CLIENT;
+
+Cette requête affiche tous les clients.
+
+------------------------------------------------------------
+
+3. Caractéristiques du SQL
+---------------------------
+
+a) Structure fixe
+Les tables doivent être définies à l'avance.
+
+Exemple :
+CREATE TABLE CLIENT (
+    id INT,
+    nom VARCHAR(50),
+    ville VARCHAR(50)
+);
+
+b) Relations
+Les tables peuvent être liées entre elles grâce aux clés étrangères.
+
+c) Transactions ACID
+SQL garantit :
+- Atomicité
+- Cohérence
+- Isolation
+- Durabilité
+
+Cela permet une grande fiabilité des données.
+
+------------------------------------------------------------
+
+4. NoSQL : Définition
+
+                NoSQL signifie :
+                  Not Only SQL
+
+Les bases NoSQL ont été créées pour gérer :
+- de très grandes quantités de données
+- des données non structurées
+- les applications web modernes
+- les systèmes distribués
+
+Exemples de bases NoSQL :
+- MongoDB
+- Cassandra
+- Redis
+- CouchDB
+
+
+5. Types de bases NoSQL
+
+
+a) Clé / Valeur
+Exemple :
+clé -> valeur
+
+"user1" -> "Alice"
+
+Exemple de SGBD :
+Redis
+
+
+
+b) Document
+Les données sont stockées sous forme de documents JSON.
+
+Exemple :
+
+{
+    "nom": "Alice",
+    "ville": "Paris",
+    "age": 22
+}
+
+Exemple de SGBD :
+MongoDB
+
+c) Colonnes
+Les données sont organisées par colonnes.
+
+Exemple :
+Cassandra
+
+d) Graphe
+Les données sont reliées par des relations.
+
+Exemple :
+Neo4j
+
+Utilisé dans :
+- réseaux sociaux
+- recommandations
+- cartographie
+
+
+6. Caractéristiques du NoSQL
+
+
+a) Structure flexible
+Les données peuvent changer facilement.
+
+Deux documents peuvent avoir des champs différents.
+
+b) Scalabilité horizontale
+On peut ajouter plusieurs serveurs facilement.
+
+c) Performances élevées
+Très utilisé pour :
+- Big Data
+- réseaux sociaux
+- applications temps réel
+
+------------------------------------------------------------
+
+7. Différences entre SQL et NoSQL
+----------------------------------
+
++----------------------+--------------------------+---------------------------+
+| Critère              | SQL                      | NoSQL                     |
++----------------------+--------------------------+---------------------------+
+| Structure            | Tables                   | Flexible                  |
+| Schéma               | Fixe                     | Dynamique                 |
+| Relations            | Oui                      | Rarement                  |
+| Langage              | SQL                      | Variable                  |
+| Scalabilité          | Verticale                | Horizontale               |
+| Transactions ACID    | Oui                      | Parfois limitées          |
+| Type de données      | Structurées              | Structurées ou non        |
+| Utilisation          | Gestion classique        | Big Data / Web moderne    |
++----------------------+--------------------------+---------------------------+
+
+
+8. Avantages du SQL
+- Très fiable
+- Facile pour les relations complexes
+- Transactions sécurisées
+- Standard très répandu
+
+Inconvénients :
+- Moins flexible
+- Scalabilité plus difficile
+
+
+9. Avantages du NoSQL
+----------------------
+- Très rapide
+- Flexible
+- Bonne gestion du Big Data
+- Adapté au cloud
+
+Inconvénients :
+- Moins de standardisation
+- Relations plus compliquées
+- Transactions parfois limitées
+
+-----
+
+10. Quand utiliser SQL ?
+-------------------------
+Utiliser SQL pour :
+- banques
+- applications de gestion
+- comptabilité
+- systèmes nécessitant une forte cohérence
+
+
+11. Quand utiliser NoSQL ?
+---------------------------
+Utiliser NoSQL pour :
+- réseaux sociaux
+- applications temps réel
+- Big Data
+- applications web modernes
+- IoT
+
+
+
+12. Exemple comparatif
+-----------------------
+
+SQL :
+
+CREATE TABLE Etudiant (
+    id INT,
+    nom VARCHAR(50)
+);
+
+NoSQL (MongoDB) :
+
+{
+    "_id": 1,
+    "nom": "Alice"
+}
+
+
+
+13. Conclusion
+---------------
+SQL et NoSQL répondent à des besoins différents.
+
+SQL :
+- idéal pour les données structurées
+- excellent pour les relations
+- très fiable
+
+NoSQL :
+- idéal pour les gros volumes
+- flexible
+- performant pour les applications modernes
+
+Aujourd'hui, beaucoup d'entreprises utilisent les deux technologies ensemble.
+
+. Créer une base de données
+use ecole
+5. Créer une collection
+db.createCollection("etudiants")
+6. Ajouter des données
+db.etudiants.insertOne({nom:"Ali", age:20})
+
+db.etudiants.insertMany([
+{nom:"Sara", age:22},
+{nom:"Ahmed", age:21}
+])
+7. Afficher les données
+db.etudiants.find()
+db.etudiants.find().pretty()
+8. Modifier les données
+db.etudiants.updateOne(
+{nom:"Ali"},
+{$set:{age:25}}
+)
+9. Supprimer les données
+db.etudiants.deleteOne({nom:"Sara"})
+10. Commandes utiles
+show dbs
+show collections
+db.dropDatabase()
+
+
+
+

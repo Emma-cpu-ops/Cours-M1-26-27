@@ -1,0 +1,217 @@
+*Mois de Septembre*
+
+* Un projet: c''est une initiation temporaire dans le but de creer un service ou un produit qui est unique
+
+* Dans un projet il faut des cahiers des charges.
+
+* caracteristiques :
+- produit, service ou resultat unique
+-  limité dans le temps
+- Répond à des contraintes (argent, temps, delai, qualité, ressources) et objectifs
+- induit du changement
+
+* projet vs opération (points communs et différences) :
+- Points communs :
+  - Les deux nécessitent des ressources mobilisé (humaines, financières, matérielles)
+  - Les deux ont des objectifs à atteindre
+  - Les deux peuvent être planifiés et suivis
+- Différences :
+  - Un projet est temporaire et unique, tandis qu'une opération est continue et répétitive
+  - Un projet a un début et une fin définis, tandis qu'une opération peut être en cours indéfiniment
+
+* La gestion de projet: c'est une discipline qui concsiste a la mise en œuvre de connaissances, compétences, 
+  outils et techniques tout au long d'un cycle de vie pour répondre aux exigences d'un projet.
+
+* un projet bien géré vs mal géré :
+- Bien géré :
+  - atteint les objectifs fixés
+  - repond aux attentes des parties prenantes
+  - rendre le projet dans les limites de temps, budget et qualité
+  - gere les risques et les changements efficacement
+- Mal géré :
+  - dépasse les délais et le budget
+  - ne répond pas aux attentes des parties prenantes
+  - manque de communication et de coordination
+  - absence de planification et de suivi
+
+* contextes de la gestion de projet (3 façons de gérer un projet) :
+  - De façon independante: tout seul, sans coordination avec d'autres projets ou programmes.
+  - Dans un programme: c'est un ensemble de projets gérés de manière coordonnée pour obtenir des bénéfices 
+     et un contrôle qui ne seraient pas disponibles si les projets étaient gérés individuellement.
+  - Dans un portefeuille: c'est un ensemble de projets, programmes et autres travaux regroupés pour faciliter 
+     la gestion efficace de ce travail afin d'atteindre les objectifs stratégiques de l'organisation.
+* Consolidation:
+  - planification, organisation, direction et contrôle des ressources pour atteindre les objectifs d'un projet.
+
+* Environnement de projet: 
+  - c'est l'ensemble des conditions, influences et facteurs qui affectent la réalisation d'un projet. 
+   Il peut inclure des aspects internes (culture organisationnelle, structure, processus) et externes 
+   (marché, réglementation, technologie).
+  - Facteurs internes: ressources, compétences, culture organisationnelle, processus internes.
+  - Facteurs externes: marché, réglementation, technologie, conditions économiques, environnement social et politique.
+
+* Le chef de projet: c'est la personne responsable de la planification, de l'exécution et de la clôture d'un projet. 
+  Il doit posséder des compétences en gestion, communication, leadership et résolution de problèmes.
+  - Rôles:
+    - Définir les objectifs et les livrables du projet
+    - Planifier et organiser les ressources nécessaires
+    - Gérer les risques et les changements
+    - Communiquer avec les parties prenantes
+    - Suivre l'avancement du projet et prendre des décisions pour assurer le succès du projet
+
+* Le statut co
+  - Les choses restent tels quels sont
+
+* Gestion et leadership:
+- Dans la gestion, on dirige , on s'appui sur le controle et le statut co
+- Dans le leadership, on va guider les gens , influncer, collaborer, cibler les activites a long terme, motivé, inspirer
+
+* Les acteurs :
+ - le sponsor: charger d'approuvé les objectifs, représente et defends notre projet
+ - le client, MOA(maitrise d'ouvrage): celui qui veut
+ - le chef de projet: celui qui conduit le projet
+ - l'equipe: toutes les personnes qui vont contribuer au projet
+ - les parties prenantes: c'est une personne, groupe ou organisation qui peu affecter notre projet , etre affecter par le projet , avoir le sentiment d'etre affecter par le projet
+ - Maitrise d'œuvre: celui qui fabrique le projet
+
+* instances du projet: ce sont des moments, des groupes formés avec des réunions pour pouvoir discuter l'avancement
+ - le comité projet (COPROJ): le moment ou on va faire un recap de ce qu'on a fait et qu'on fera sur le projet. suivre l'avancement
+ - Le comité de pilotage (COPIL): on parle de strategie, de discussion budgetaire, des risques. 
+
+* La divergeance de projet: dire quels sont les gens qui participe et quels sont le niveau de dicision et pouvoir dire comment on va faire pour presenter le projet
+
+![alt text](image.png)
+- Solution:
+Sujet: Exo – Gouvernance Projet : Plateforme Alumni
+1. Contexte et problématique
+Créer une plateforme permettant aux anciens élèves, étudiants et à l’école de rester en contact et de développer leur réseau.
+Problématique : Comment faciliter les échanges et le networking entre les étudiants et les anciens élèves ?
+2. Objectifs
+Créer un annuaire des anciens élèves
+Faciliter les échanges
+Partager des offres d’emploi/stage
+Organiser des événements
+Permettre à l’école de gérer son réseau Alumni
+3. Périmètre
+Inclus :
+Création de compte et profil
+Recherche d’alumni
+Messagerie
+Offres d’emploi
+Événements
+Administration
+Non inclus :
+Application mobile
+Paiement
+Visioconférence
+4. Équipe projet
+Rôle	Mission
+Chef de projet	Organise et suit le projet
+Développeur Front	Crée l'interface
+Développeur Back	Crée le serveur et la base de données
+UX/UI Designer	Crée les maquettes
+Testeur	Vérifie la qualité et cherche les bugs
+5. Outils de communication
+Teams / Discord : communication
+GitLab / GitHub : code et tâches
+Figma : maquettes
+Notion : documentation
+Trello / Jira : suivi du projet
+6. Instances de gouvernance
+ 
+Instance	Fréquence	Participants	Rôle
+COPIL	Toutes les 2 semaines	École + chef de projet	Décisions importantes
+Comité projet	Chaque semaine	Toute l'équipe	Suivi de l'avancement
+Daily	Tous les jours	Équipe projet	Faire le point sur les tâches
+Sprint Review	Toutes les 2 semaines	Équipe + école	Présenter le travail réalisé
+Rétrospective	Toutes les 2 semaines	Équipe	Améliorer la façon de travailler
+ 
+[text](<../../../Downloads/Bleu Foncé Technologie Moderne Entreprise Informatique Présentation (1).pdf>)
+-----
+METTRE EN AVANT LES CHIFFRES DANS LE CONTEXTE AVANT DE VENIR SUR LA PROBLEMATIQUE.
+------
+DANS LES INSTANCES C'EST POUR DIRE EN QUOI VA CONCISTÉ CE PROJET
+------
+DANS LE PERIMETRE IL FAUT ETRE PLUS PRÉCIS DANS LES TERMES.
+------
+METTRE LES ICÔNES DES OUTILS
+FAIRE UN ORGANIGRAMME D'ENTREPRISE
+------
+METTRE LES TOUT CEUX QUI VONT INTERVENIR DANS L'EQUIPE PRPJET 
+------
+
+
+*Mois de Octobre*
+
+- à partie du moment ou on entend objectif strategie, on pense au portefeuille
+* Les actifs organisationnels c'est tous ce qui est pratiquess, connaissances ou tout objet provenant des organisations réalisatrices. 
+  - les processus, politiques internes et procédures
+* La Matrice RACI : est un outil visuel de gestion de projet qui sert à clarifier les rôles et les responsabilités de chaque acteur pour chaque tâche.
+L'acronyme RACI
+
+Le mot RACI est un acronyme anglais qui désigne quatre niveaux d'implication :
+• R – Responsible (Réalisateur / Acteur) : La personne qui exécute concrètement la tâche. (Plusieurs "R" sont possibles)
+• A – Accountable (Approbateur / Autorité) : La personne qui valide le travail, rend des comptes et possède le pouvoir de décision final. (Règle d'or : un seul "A" par tâche)
+• C – Consulted (Consulté) : Les experts ou parties prenantes dont l'avis est requis avant de valider ou réaliser l'action (communication bidirectionnelle).
+• I – Informé (Informed) : Les personnes tenues au courant des avancées ou des résultats, mais qui n'interviennent pas dans l'action (communication unidirectionnelle).
+
+* La phase d'avant projet : 
+  - pourquoi nous voulons faire ce projet?
+  - qu'est-ce que ce projet vas nous rapporter pour qu'on puisse s'y lancer?
+  - quels sont les options que nous avont ?
+  - justifier le bien fonder du projet
+  - dans l'avant projet on parle du Business Case (le livrable) = étude d'opportunité
+  - evaluation des besoins
+    - justifier et documenter le projet dans le business case
+  - demontrer le bien fonder de projet
+  - faire un lead assessment
+
+*** Note ***
+- lorsqu'il ya un losange dans un planning c'est que c'est un jalon
+- CRM = customer relationship management c'est un moyen de gerer les relations clients
+
+* La phase d'initialisation
+  - ou on dit qu'on va demarrer le projet
+
+* La phase de plannification
+  - plan projet
+
+* La phase d'excécution-contrôle 
+  - Le contrôle se fais en parallele de l'exécution
+  
+**Note**
+- pendant l'excecution et le controle, si jamais il ya besoin on peux revenir sur l'étape de planification pour modifier le plan projet. 
+
+* La phase de clôture
+
+* La technique : le diagramme de causes-effets (ichikawa, arretes de poisson)
+  - utiliser pour identifier, organiser les possibles causes d'un probleme
+  - on va presenter graphiquement les relations causes-effets
+C'est à quel moment on le fait?
+  - les 5 pourquoi:
+   - pourquoi le probleme?
+   - pourquoi (en haut) ?
+   - pourquoi pourquoi (en haut) ?
+   - pourquoi pourquoi pourquoi (en haut) ?
+   - pourquoi pourquoi pourquoi pourquoi(en haut) ?
+
+* Exercices
+![alt text](image-1.png)
+- plan d'action
+- diagramme d'ichikawa
+Dalila&Co – Analyse des causes racines (2).pptx
+
+*Mois de Novembre*
+
+* Le business case
+ - Ce sont les besoins de l'organisation qu'il faut determiner
+ - faire l'analyse de la situation
+
+* L'analyse SWOT 
+ - outils d'analyse strats qui vise à déterminé:
+   - S (Strenghts) pour Forces 
+   - W (weaknesses) pour Faiblesses
+   - O (opportunities) pour Opportunités
+   - T (treaths) pour Ménaces
+
+* Un ERP : Entreprise Ressources Planning

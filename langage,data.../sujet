@@ -1,0 +1,60 @@
+Regis
+
+Devoir - Présentation d’une base de données
+Objectif
+Choisissez une base de données présentée pendant le cours et réalisez une présentation permettant d’expliquer son fonctionnement, ses propriétés techniques et ses principaux cas d’utilisation.
+Contenu attendu
+1. Présentation générale
+Nom et historique de la base de données
+Catégorie : relationnelle, orientée documents, clé-valeur, colonnes, graphe, moteur de recherche, etc.
+Principales caractéristiques et propriétés
+Organisation et modèle de stockage des données
+
+2. Présentation des propriétés
+Présenter concrètement les principales propriétés de la base de données
+Expliquer son fonctionnement à l’aide d’exemples
+Montrer comment les données sont structurées et stockées
+
+3. Opérations CRUD
+Présenter et exécuter les principales opérations CRUD :
+CREATE : création ou insertion de données
+READ : consultation avec SELECT ou une commande équivalente
+UPDATE : modification des données
+DELETE : suppression des données
+Les commandes devront être accompagnées d’explications et de leurs résultats.
+
+4. ACID, BASE et théorème de CAP
+Indiquer si la base de données respecte principalement le modèle ACID ou BASE
+Positionner la base de données selon le théorème de CAP
+Justifier ce positionnement à partir de son architecture et de son fonctionnement
+
+5. Architecture distribuée
+Présenter les mécanismes proposés par la base de données concernant :
+La distribution des données
+Le partitionnement ou sharding
+La réplication
+La scalabilité horizontale et/ou verticale
+La résilience
+La tolérance aux pannes
+
+6. Cas d’utilisation
+Principaux domaines d’utilisation
+Exemples d’applications, de projets ou d’entreprises utilisant cette base
+Avantages et limites
+Situations dans lesquelles cette base est recommandée
+Situations dans lesquelles une autre technologie serait préférable
+
+Modalités de rendu
+Vous devez enregistrer une vidéo de présentation d’une durée comprise entre 5 et 7 minutes, notamment à l’aide de Microsoft Teams.
+La vidéo devra :
+Présenter clairement la base de données choisie
+Traiter l’ensemble des éléments demandés
+Inclure une démonstration des opérations CRUD
+Montrer les commandes exécutées et leurs résultats
+Être structurée, lisible et audible
+Mentionner les sources utilisées
+La vidéo devra être déposée directement dans l’espace de rendu du devoir.
+
+Date limite
+Le devoir doit être déposé au plus tard le 14 octobre 2026 à 23 h 59.
+Tout travail déposé après cette date sera considéré comme en retard.

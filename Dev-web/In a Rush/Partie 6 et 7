@@ -1,0 +1,289 @@
+Étape 1 – Parties 6 & 7 : Organisation de l'équipe et du repository
+6. Organisation de l'équipe
+6.1 Waterfall (modèle en cascade)
+Le waterfall enchaîne des phases dans un ordre fixe, chacune devant être terminée avant la suivante : exigences, analyse, conception, développement, tests, mise en production.
+Origine. Le modèle est associé à l'article de Winston W. Royce, Managing the Development of Large Software Systems, publié en 1970 (IEEE WESCON). Paradoxe souvent cité : Royce n'utilise jamais le mot « waterfall » et critique lui-même l'approche séquentielle en un seul passage. Il recommandait déjà des retours en arrière et des itérations. Le modèle a pourtant servi de référence pendant la seconde moitié du XXe siècle (Saravanos, 2025).
+« I believe in this concept, but the implementation described above is risky and invites failure. » En français : « Je crois en ce concept, mais la mise en œuvre décrite ci-dessus est risquée et expose à l'échec. » (Royce, 1970, juste après le schéma séquentiel)
+Avantages
+Planification claire : dates, livrables et budget sont fixés dès le départ.
+Documentation complète à chaque phase, utile pour reprendre le projet.
+Simple à comprendre et à suivre pour une équipe débutante.
+Inconvénients
+Très peu de place au changement : modifier une règle du jeu après la conception coûte cher.
+On ne teste qu'à la fin : les bugs et les problèmes de gameplay sont découverts tard.
+Aucune version jouable avant la fin du projet, donc pas de retour des joueurs en cours de route.
+Pour notre jeu : peu adapté. Le gameplay d'un jeu doit être testé et ajusté en continu (vitesse des clients, difficulté des niveaux).
+6.2 Cycle en V
+Le cycle en V prolonge le waterfall : la branche descendante décompose le projet (besoins, spécifications, conception générale, conception détaillée), puis la branche montante le vérifie (tests unitaires, tests d'intégration, validation, recette). Chaque étape de conception a son étape de test en face.
+Origine. Le V-Modell allemand démarre en 1986 comme projet du ministère de la Défense ; il reste aujourd'hui la référence des projets de l'administration fédérale allemande (version V-Modell XT). Aux États-Unis, Kevin Forsberg et Harold Mooz présentent leur « Vee model » en octobre 1991 au symposium NCOSE (FHWA). Il reste utilisé pour les projets aux exigences strictes et stables, comme les logiciels pour l'aéronautique.
+Avantages
+Les tests sont préparés dès la conception, ce qui améliore la qualité finale.
+Très structuré et traçable : on sait quel test valide quelle exigence.
+Adapté quand les besoins sont stables et le cahier des charges très précis.
+Inconvénients
+Aussi rigide que le waterfall : revenir en arrière est coûteux (La Fabrique du Net).
+« Effet tunnel » : le produit n'est visible et testable qu'en fin de projet.
+Lourd en documentation pour une petite équipe sur un projet court.
+Pour notre jeu : mieux que le waterfall sur la qualité, mais nos règles de jeu ne sont pas encore figées. Un modèle qui suppose des besoins stables ne nous convient pas.
+6.3 Méthodes agiles (Scrum, Kanban)
+L'agile découpe le projet en courtes itérations qui livrent chacune une version utilisable, puis ajuste le plan selon les retours.
+Origine. Le Manifeste agile est rédigé du 11 au 13 février 2001 à Snowbird (Utah) par 17 développeurs, dont Kent Beck, Martin Fowler et Bob Martin. Ils représentaient des méthodes déjà existantes (Scrum, Extreme Programming, DSDM…) et cherchaient une alternative aux processus lourds centrés sur la documentation. Le manifeste pose 4 valeurs, dont « l'adaptation au changement plus que le suivi d'un plan ».
+Scrum est le cadre agile le plus utilisé dans chacun des rapports annuels State of Agile. Il est défini par le Scrum Guide de Ken Schwaber et Jeff Sutherland, dont la dernière version date du 18 novembre 2020 (plus courte, une seule équipe, ajout du Product Goal). Il repose sur :
+3 rôles : Product Owner (priorise le backlog), Scrum Master (fait respecter le cadre, lève les blocages), Developers (réalisent).
+5 événements : le Sprint (un mois maximum), le Sprint Planning, le Daily Scrum (15 minutes), la Sprint Review et la Rétrospective.
+3 artefacts : le Product Backlog, le Sprint Backlog et l'Incrément, validé par une « Definition of Done ».
+Une équipe de 10 personnes ou moins.
+Kanban est plus léger : un tableau « À faire / En cours / En test / Terminé », une limite de tâches en cours, pas de sprints imposés.
+Avantages
+On obtient une version jouable tôt, puis à chaque sprint : le gameplay est testé en continu.
+Le changement est prévu : on peut ajuster une règle (patience des clients, difficulté) sans tout refaire.
+Tout le monde voit l'avancement, ce qui répartit mieux la charge et motive l'équipe.
+Inconvénients
+Demande de la discipline : rituels réguliers et backlog à jour.
+Moins de visibilité sur la date de fin exacte si le périmètre change souvent.
+La documentation peut être négligée, alors que notre projet en exige une.
+6.4 Comparatif et choix : Scrum allégé avec un tableau Kanban
+Critère
+Waterfall
+Cycle en V
+Agile (Scrum)
+Acceptation du changement
+Très faible
+Faible
+Élevée
+Première version jouable
+En fin de projet
+En fin de projet
+Dès le 1er sprint
+Tests
+À la fin
+Préparés tôt, exécutés à la fin
+À chaque sprint
+Documentation
+Très complète
+Très complète
+Juste nécessaire
+Adapté à
+Besoins figés
+Besoins figés, projets critiques
+Besoins qui évoluent, petites équipes
+
+Notre choix : Scrum, allégé pour une équipe étudiante, avec un tableau Kanban pour suivre les tâches.
+Justification
+Le gameplay doit être ajusté en jouant. La patience des clients, la vitesse d'arrivée et la difficulté adaptative ne se règlent pas sur papier. Il faut tester une version jouable à chaque sprint.
+Les fonctionnalités se découpent bien en incréments : login et register, déplacement des 2 joueurs, clients et jauge de patience, préparation des commandes, fin de journée et score, personnalisation du café.
+Nous sommes 5, bien en dessous de la limite de 10 du Scrum Guide. Un point court régulier suffit à coordonner tout le monde.
+Le projet est livré par étapes : chaque étape du projet correspond naturellement à une Sprint Review.
+Pour éviter le défaut de l'agile sur la documentation, la mise à jour du dossier fait partie de notre Definition of Done.
+Mise en pratique
+Sprints de 2 semaines, à ajuster selon le calendrier des rendus.
+Product Owner : la personne qui porte la vision du jeu (proposition : Antoine, auteur de l'idée, à valider par l'équipe).
+Scrum Master : un rôle tournant à chaque sprint, pour que chacun le tienne au moins une fois.
+Rituels adaptés : planning en début de sprint (1 h), point de 10 à 15 minutes deux ou trois fois par semaine sur Discord, démo et rétrospective en fin de sprint (1 h).
+Outil : Jira, que l'équipe utilise déjà pour la documentation et qu'elle garde pour le développement. Le tableau suit les colonnes À faire / En cours / En review / Terminé. Chaque ticket est lié à une branche et à un pull request (voir partie 7).
+Definition of Done : la fonctionnalité marche en jeu à 2 joueurs, le code est relu par une autre personne, fusionné dans develop, et la documentation est à jour.
+Exemple de backlog initial (à compléter en équipe)
+Priorité
+Fonctionnalité (user story)
+1
+En tant que joueur, je peux créer un compte et me connecter
+2
+En tant que joueurs, nous nous déplaçons à deux dans le café en local
+3
+En tant que serveur, je prends la commande d'un client et je vois sa jauge de patience
+4
+En tant que barista, je prépare boissons et nourriture et je les transmets au serveur
+5
+En tant que joueurs, nous voyons notre score et la satisfaction en fin de journée (15 minutes)
+6
+En tant que joueurs, nous échangeons nos rôles en pleine partie
+7
+En tant que joueurs, nous décorons et améliorons notre café entre deux journées
+8
+En tant que joueurs, la difficulté s'adapte à nos résultats précédents
+
+7. Organisation du repository
+Un modèle de branches fixe comment chacun crée, nomme et fusionne ses branches Git. Comme demandé dans les consignes, nous comparons les deux grands modèles : Gitflow et le Trunk-Based Development. Ils représentent deux philosophies opposées : isoler le travail dans des branches, ou l'intégrer en continu dans une seule branche.
+7.1 Gitflow
+Origine. Gitflow est proposé par Vincent Driessen le 5 janvier 2010 dans l'article A successful Git branching model. Il est considéré comme l'un des premiers modèles de branches Git formalisés à s'être largement diffusés. Il est accompagné d'une extension en ligne de commande, git flow, qui automatise la création et la fusion des branches (Atlassian).
+Principe. Le modèle s'appuie sur des branches aux rôles bien séparés.
+Branche
+Durée de vie
+Part de
+Revient dans
+Rôle
+main
+Permanente
+—
+—
+Code prêt pour la production ; chaque commit est une version taguée
+develop
+Permanente
+main
+—
+Intégration des fonctionnalités de la prochaine version
+feature/*
+Temporaire
+develop
+develop
+Développement d'une fonctionnalité
+release/*
+Temporaire
+develop
+main et develop
+Préparation d'une version : derniers correctifs, numéro de version
+hotfix/*
+Temporaire
+main
+main et develop
+Correction urgente d'un bug en production
+
+Fait marquant. Le 5 mars 2020, Driessen ajoute une « note de réflexion » en tête de son article. Il constate que Gitflow est parfois appliqué comme un dogme. Il le déconseille aux équipes qui livrent en continu, comme les applications web, et le recommande pour les logiciels livrés en versions explicites. Sa conclusion : « Consider your own context. », c'est-à-dire « Tenez compte de votre propre contexte. »
+Avantages
+Une version stable est toujours disponible sur main, pendant que le développement continue sur develop.
+Des rôles de branches clairs, faciles à expliquer à une équipe qui débute avec Git.
+Le travail de chacun est isolé dans sa branche feature/* : une fonctionnalité inachevée ne gêne pas les autres.
+Adapté aux livraisons par versions (v0.1, v0.2…), avec un historique lisible.
+Aucun outil payant ni infrastructure nécessaire : il fonctionne avec Git et GitHub seuls.
+Inconvénients
+Plus de branches et plus de fusions, donc plus de manipulations.
+Des branches qui vivent longtemps : plus elles s'éloignent de develop, plus les conflits de fusion sont gros. AWS cite ces branches longues comme une difficulté typique de Gitflow (AWS).
+L'intégration arrive tard : un problème entre deux fonctionnalités n'apparaît qu'au moment de la fusion.
+Trop lourd pour le déploiement continu, de l'aveu même de son auteur.
+7.2 Trunk-Based Development
+Origine. Contrairement à une idée reçue, ce modèle n'est pas récent. Le site de référence trunkbaseddevelopment.com, tenu par Paul Hammant, le décrit comme un choix de branchement pratiqué depuis le milieu des années 1990, et envisagé dès les années 1980. Il est utilisé à très grande échelle par Google, avec environ 35 000 développeurs sur un seul dépôt, et par Facebook.
+Principe. Tous les développeurs travaillent sur une seule branche, le « trunk » (main). Il n'y a ni develop ni branches longues. Chacun intègre de petits changements au moins une fois par jour (Atlassian). Le trunk doit rester utilisable en permanence.
+Variantes
+Commit direct sur le trunk, réservé aux très petites équipes.
+Branches très courtes (short-lived feature branches) : quelques heures, une pull request, une relecture, puis fusion.
+Branches de release facultatives, coupées du trunk au moment de livrer puis supprimées.
+Prérequis (selon trunkbaseddevelopment.com)
+Un serveur d'intégration continue (CI) qui vérifie automatiquement que chaque commit ne casse pas le build.
+Des tests automatisés (unitaires et d'intégration), lancés en local avant chaque push.
+Une relecture de code rapide, idéalement plusieurs fois par jour.
+Des feature flags (interrupteurs dans le code) ou la technique branch by abstraction, pour fusionner une fonctionnalité inachevée sans qu'elle soit visible.
+Fait marquant : la recherche DORA. Le programme de recherche DORA (DevOps Research and Assessment), racheté par Google en décembre 2018, mesure chaque année les performances des équipes logicielles. D'après ses données de 2016 et 2017, les équipes qui pratiquent le trunk-based livrent plus vite, avec plus de stabilité et de disponibilité (DORA). DORA fixe des repères précis : 3 branches actives ou moins, au moins une fusion par jour, aucun gel de code. Le rapport DORA 2021 l'affirme ainsi : « elite performers who meet their reliability targets are 2.3 times more likely to use trunk-based development », soit « les équipes d'élite qui atteignent leurs objectifs de fiabilité ont 2,3 fois plus de chances d'utiliser le trunk-based development » (LaunchDarkly). AWS le recommande aujourd'hui comme la stratégie de branches la plus efficace en contexte DevOps (AWS).
+Avantages
+Intégration continue réelle : les problèmes entre fonctionnalités apparaissent tout de suite, et non au moment d'une grosse fusion.
+Conflits petits et rares, puisque personne ne s'éloigne longtemps du trunk.
+Relectures plus rapides, car les changements sont petits.
+Livraison possible à tout moment, c'est la base du déploiement continu (CI/CD).
+Inconvénients
+Il exige une infrastructure DevOps : CI, tests automatisés, feature flags.
+Il demande de l'expérience : il faut savoir découper son travail en morceaux de quelques heures, et une erreur casse le trunk pour toute l'équipe.
+Les pièges sont connus : relectures trop lentes, tests absents avant le commit, trunk qui ne compile plus (DORA).
+Les feature flags s'accumulent et doivent être nettoyés régulièrement, sinon le code devient difficile à lire.
+7.3 Comparatif et choix : Gitflow simplifié
+Critère
+Gitflow
+Trunk-Based Development
+Année de référence
+2010 (Vincent Driessen)
+Pratiqué depuis les années 1990, formalisé par Paul Hammant
+Branches permanentes
+2 (main, develop)
+1 (le trunk, main)
+Durée de vie d'une branche
+Plusieurs jours, parfois des semaines
+Quelques heures, moins d'une journée
+Fréquence d'intégration
+À la fin de chaque fonctionnalité
+Au moins une fois par jour
+Risque de conflits
+Plus élevé (grosses fusions)
+Faible (petites fusions)
+Version stable disponible
+Oui, main est isolée du développement
+Oui, si les tests et la CI sont solides
+Infrastructure nécessaire
+Aucune (Git et GitHub suffisent)
+CI/CD, tests automatisés, feature flags
+Coût pour nous
+Nul
+Faible en argent, élevé en temps et en maintenance
+Niveau d'expérience requis
+Débutant à intermédiaire
+Confirmé
+Idéal pour
+Logiciels livrés en versions
+Applications déployées en continu, équipes DevOps matures
+
+Notre choix : un Gitflow simplifié, avec main, develop, des branches feature/* courtes et des hotfix/* si besoin, sans branches release/*.
+Justification
+Notre jeu est livré en versions explicites, une par étape ou soutenance, et non déployé en continu. C'est précisément le cas où Driessen recommande encore Gitflow dans sa note de 2020.
+Pas d'infrastructure à mettre en place. Gitflow fonctionne avec Git et GitHub seuls, sans pipeline CI obligatoire, sans tests automatisés préalables et sans service de feature flags. Notre temps va au jeu, pas à l'outillage.
+Aucun coût. Nous n'avons besoin d'aucun service cloud payant ni d'aucun serveur à héberger, à condition d'utiliser un repository public (voir « Protection des branches » en 7.4).
+main reste toujours prêt pour une démo. L'équipe continue d'intégrer sur develop sans risquer de casser la version présentée au professeur.
+Adapté à notre niveau et à notre rythme. Nous travaillons par sessions, pas tous les jours. Une branche par fonctionnalité (joueurs, clients, commandes, personnalisation, comptes) isole le travail de chacun.
+Simplifié pour corriger ses défauts. Nous supprimons les branches release/*, inutiles avec une seule version à la fois. Nous gardons des feature/* de quelques jours au plus : nous reprenons ainsi la bonne pratique centrale du Trunk-Based (branches courtes, intégration fréquente) sans son infrastructure.
+Évolution possible. Si le projet continue après le rendu, nous pourrons ajouter un pipeline GitHub Actions simple qui vérifie que le jeu compile à chaque pull request. C'est un premier pas vers l'intégration continue, gratuit sur un repository public.
+7.4 Mise en place dans notre repository
+Comment sont organisées nos branches
+main et develop sont communes à toute l'équipe. main contient la version propre, présentée au professeur. develop rassemble le travail en cours de tout le monde. Personne ne pousse directement sur ces deux branches.
+Il n'y a pas de branche par personne, mais une branche par tâche. Chaque membre crée une branche depuis develop pour une tâche précise, la fusionne par pull request une fois terminée, puis la supprime. Une même personne aura donc plusieurs branches au fil du projet.
+Chemin d'une tâche : branche de tâche → pull request et relecture → develop → en fin de sprint → main.
+Nommage des branches
+Chaque nom de branche indique le type de travail, le ticket Jira, la personne et la tâche, au format type/TICKET-prenom-tache. On sait ainsi d'un coup d'œil qui travaille sur quoi, et à quel ticket la branche correspond.
+Élément
+Rôle
+Exemple
+type
+Nature du travail : feature (nouvelle fonctionnalité), fix (correction), hotfix (correction urgente sur main), docs (documentation)
+feature
+TICKET
+Numéro du ticket Jira, qui relie la branche à la tâche et à son suivi
+CAF-12
+prenom
+Personne qui travaille sur la branche
+marietou
+tache
+Description courte de la tâche
+jauge-patience
+
+Exemples complets :
+feature/CAF-12-marietou-jauge-patience
+fix/CAF-27-antoine-collision-comptoir
+docs/CAF-5-grace-regles-du-jeu
+Règles : des tirets entre les mots, pas d'espaces ni d'accents, tout en minuscules sauf la clé du ticket. CAF est un exemple : on utilise la vraie clé de notre projet Jira. Une fois GitHub connecté à Jira (application GitHub for Jira), une branche dont le nom contient la clé du ticket s'affiche automatiquement dans ce ticket. La clé doit respecter le format Jira : au moins deux lettres majuscules, un tiret et un numéro, par exemple ABC-123.
+Fonctionnement au quotidien
+Je prends un ticket dans Jira, par exemple « jauge de patience ».
+Je crée ma branche depuis develop : feature/CAF-12-marietou-jauge-patience.
+Je fais des commits petits et clairs, et je récupère régulièrement les changements de develop pour limiter les conflits.
+J'ouvre une pull request vers develop, au plus tard quelques jours après avoir créé la branche.
+Un autre membre relit le code et teste la fonctionnalité à 2 joueurs, puis valide.
+La branche est fusionnée dans develop, puis supprimée.
+À chaque fin de sprint ou de rendu, develop est fusionnée dans main et taguée (v0.1, v0.2…).
+Un bug urgent sur la version de démo passe par une branche hotfix/* créée depuis main, puis fusionnée dans main et dans develop.
+Conventions de l'équipe
+Noms de branches : format type/TICKET-prenom-tache (voir « Nommage des branches » ci-dessus).
+Messages de commit au format Conventional Commits : feat: ajout de la jauge de patience, fix: le barista ne traverse plus le comptoir, docs: mise à jour du MCD.
+Protection des branches : pas de push direct sur main ni sur develop, et au moins 1 relecture par pull request. Sur GitHub, cette protection est disponible gratuitement pour un repository public. Pour un repository privé, elle demande un plan payant comme GitHub Pro ou Team (GitHub Docs). C'est un point à décider en équipe.
+Fichiers sensibles : un .gitignore adapté au moteur choisi, et aucun mot de passe ni clé de base de données dans le repo. Ils vont dans un fichier .env non versionné.
+Un README à la racine pour installer et lancer le jeu.
+Sources
+Royce, W. W. (1970). Managing the Development of Large Software Systems, Proceedings IEEE WESCON.
+Winston W. Royce, Wikipedia.
+Saravanos, A. (2025). A Brief History of the Waterfall Model, arXiv.
+Prechelt, L. V-Modell XT, Freie Universität Berlin.
+Systems Engineering Guidebook – Vee model, U.S. Federal Highway Administration.
+Qu'est-ce que le cycle en V en gestion de projet ?, La Fabrique du Net.
+Cycle en V ou méthode agile : lequel choisir ?, HubSpot.
+History: The Agile Manifesto, agilemanifesto.org.
+Manifeste pour le développement Agile de logiciels, traduction française officielle.
+Schwaber, K., Sutherland, J. (2020). The Scrum Guide.
+Update to the Scrum Guide, Scrum.org, 18 novembre 2020.
+How the State of Agile has evolved over 17 reports, Scrum.org.
+Driessen, V. (2010, note ajoutée en 2020). A successful Git branching model.
+Gitflow workflow, Atlassian.
+Hammant, P. Trunk Based Development.
+Trunk-based development, DORA (Google Cloud).
+DORA Joins Google Cloud, DORA, 20 décembre 2018.
+Accelerate State of DevOps 2021, DORA.
+Trunk-based development, Atlassian.
+Elite performance with trunk-based development, LaunchDarkly (cite le rapport DORA 2021).
+Keep feature branches short-lived, AWS DevOps Guidance.
+About billing for GitHub Actions, GitHub Docs.
+About GitHub's plans, GitHub Docs.
+Referencing issues in your development work, Atlassian (Jira).
+Connect GitHub Cloud to Jira, Atlassian.
+Conventional Commits 1.0.0.

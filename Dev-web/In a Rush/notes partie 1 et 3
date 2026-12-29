@@ -1,0 +1,26 @@
+In the rush 
+
+1 - Étude du besoin
+
+1) La principale inspiration du jeu est Overcooked, un jeu à l'aspect mignon et cosy mais qui se trouve être une vraie course contre la montre au vu du but du jeu. 
+In a bit of a rush cherche à garder l'esprit d'Overcooked, d'être soudé en équipe mais en proposant de personnaliser, de gérer un café, d'améliorer le matériel, à l'insta des jeux de gestion/simulation 
+2) Overcooked, Waterpark Simulator (oui), Stardew Valley pour l'aspect pixel art, et la franchise papa's
+3) Tout public    
+
+3 - Règles et Fonctionnalités principales de votre jeu
+
+Le jeu se joue en multijoueur local (2 personnes pour le moment).
+
+Deux rôles : Barista (celui qui fais les boissons et la nourriture), le serveur (qui prend les commandes, répond aux éventuelles questions des clients)
+Ces derniers peuvent être interchangés en pleine partie selon le désir des joueurs. C'est votre café les gars !
+
+Déroulement d'une partie :
+
+Une partie dure 15 minutes (ce qui représente une journée dans le jeu), le but étant d'avoir effectué et réussi le plus de commande et avoir le plus haut taux de satisfaction possible).
+Les clients (bots) arrivent automatiquement. Le joueur serveur vient prendre leur commande (dans une bulle), une jauge à côté d'eux indiquent le niveau de patience qui baissera plus ou moins en fonction de leur temps d'attente vis à vis de leur commande.
+Le joueur barista prépare les boissons ou/et la nourriture afin de les transmettre au Barista pour servir les clients.
+La difficulté augmente en fonction des stats de la partie précédente (genre si tu as pué la merde la partie précédente, la rapidité ou le taux de client va pas augmenter)
+
+Plus les commandes dures, plus la patience des clients baissent et donc le bonus tu l'as dans le fion (argent perdu)
+
+A la fin de chaque partie et avant le début d'une autre, il est possible de changer les éléments de décorations ou d'ajouter/améliorer des équipements (partie tech : Un fichier JSON pour déterminer l'emplacement souhaité, sur le spritesheet de la map, des différents éléments par le joueur)

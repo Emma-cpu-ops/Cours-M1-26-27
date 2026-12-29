@@ -1,0 +1,148 @@
+4. db.clients.find()
+5. db.produits.find({prix: {$gt: 200}})
+6. db.clients.find({ville: 'Paris'})
+7. db.produits.find() .sort({ prix: -1 })
+8. db.produits.find({},{nom: 1, prix: 1})
+9. db.commandes.find({montant: {$gte: 500}})
+10. db.produits.updateOne({nom: 'PC Portable'}, {$set: {stock: 12}})
+11. db.clients.updateMany({}, {$set: {fidelite: 'False'}})
+12. db.clients.updateOne({nom: 'Bernard', prenom: 'Emma'}, {$set: {ville: 'Nice'}})
+13. db.produits.deleteMany({stock: {$lt: 10}})
+14. db.produits.insertOne({nom: 'MacOS' , categorie: 'informatique' , prix: 2000 , stock: 4})
+15. db.produits.aggregate([ {$group: {_id: null, prixmoyen: {$avg: '$prix'}}}])
+16. db.clients.aggregate([ {$group: {_id: null, nmbclients: {$sum: 1}}}])
+17. db.commandes.aggregate([ {$group: {_id: null, mtcom: {$sum: '$montant'}}}])
+18. db.produits.find({},{categorie: 1})
+    db.produits.distinct('categorie')
+19. db.clients.find({age: {$gt: 30}})
+20. db.clients.createIndex({nom: 1})
+
+
+exo 1: Master
+Partie1:
+
+use elearningm1
+db.createCollection("etudiants")
+db.createCollection("formations")
+db.createCollection("inscriptions")
+
+1. La collection etudiant contiendra les données personnelles des étudiants
+La collection formation contiendra les différentes formations proposées
+La collection inscription contiendra toutes les inscriptions à chaque formation 
+
+2. Collection etudiants
+_id : 
+nom : 
+prenom : 
+email : 
+age : 
+niveau :
+
+Collection formations
+_id : 
+titre : 
+description : 
+duree :  
+niveau :
+prix : 
+
+Collection inscriptions
+_id : 
+etudiantId : 
+formationId : 
+dateInscription : 
+statut :
+
+3. Collection etudiants:
+{
+  "_id": 1,
+  "nom": "Dupont",
+  "prenom": "Jean",
+  "email": "jean.dupont@gmail.com",
+  "age": 21,
+  "niveau": "M1"
+}
+
+Collection formations:
+{
+  "_id": 101,
+  "titre": "MongoDB",
+  "description": "Bases de données NoSQL",
+  "duree": 30,
+  "niveau": "Débutant",
+  "prix": 150
+}
+
+Collection inscriptions:
+{
+  "_id": 1001,
+  "etudiantId": 1,
+  "formationId": 101,
+  "dateInscription": "2026-09-16",
+  "statut": "active"
+}
+
+Partie 2:
+1. db.etudiants.insertMany([
+  { _id: 1, nom: "Dupont", prenom: "Jean", email: "jean.dupont@gmail.com", age: 21, niveau: "M1" },
+  { _id: 2, nom: "Martin", prenom: "Sophie", email: "sophie.martin@gmail.com", age: 22, niveau: "M1" },
+  { _id: 3, nom: "Bernard", prenom: "Lucas", email: "lucas.bernard@gmail.com", age: 20, niveau: "M1" },
+  { _id: 4, nom: "Petit", prenom: "Emma", email: "emma.petit@gmail.com", age: 23, niveau: "M1" },
+  { _id: 5, nom: "Robert", prenom: "Thomas", email: "thomas.robert@gmail.com", age: 21, niveau: "M1" },
+  { _id: 6, nom: "Richard", prenom: "Camille", email: "camille.richard@gmail.com", age: 22, niveau: "M1" },
+  { _id: 7, nom: "Durand", prenom: "Hugo", email: "hugo.durand@gmail.com", age: 24, niveau: "M1" },
+  { _id: 8, nom: "Moreau", prenom: "Chloé", email: "chloe.moreau@gmail.com", age: 20, niveau: "M1" },
+  { _id: 9, nom: "Simon", prenom: "Louis", email: "louis.simon@gmail.com", age: 23, niveau: "M1" },
+  { _id: 10, nom: "Laurent", prenom: "Julie", email: "julie.laurent@gmail.com", age: 21, niveau: "M1" }
+])
+2. db.formations.insertMany([
+  { _id: 101, titre: "MongoDB", description: "Bases de données NoSQL", duree: 30, niveau: "Débutant", prix: 150 },
+  { _id: 102, titre: "JavaScript", description: "Programmation JavaScript", duree: 40, niveau: "Intermédiaire", prix: 200 },
+  { _id: 103, titre: "Python", description: "Programmation Python", duree: 35, niveau: "Débutant", prix: 180 },
+  { _id: 104, titre: "Java", description: "Programmation Java", duree: 45, niveau: "Intermédiaire", prix: 250 },
+  { _id: 105, titre: "HTML CSS", description: "Développement web", duree: 25, niveau: "Débutant", prix: 120 },
+  { _id: 106, titre: "React", description: "Développement avec React", duree: 40, niveau: "Avancé", prix: 300 },
+  { _id: 107, titre: "Node.js", description: "Développement backend", duree: 35, niveau: "Avancé", prix: 280 },
+  { _id: 108, titre: "SQL", description: "Bases de données relationnelles", duree: 30, niveau: "Débutant", prix: 160 }
+])
+3. db.inscriptions.insertMany([
+  { _id: 1001, etudiantId: 1, formationId: 101, dateInscription: new Date("2026-09-01"), statut: "active" },
+  { _id: 1002, etudiantId: 1, formationId: 103, dateInscription: new Date("2026-09-02"), statut: "active" },
+  { _id: 1003, etudiantId: 2, formationId: 102, dateInscription: new Date("2026-09-03"), statut: "active" },
+  { _id: 1004, etudiantId: 2, formationId: 106, dateInscription: new Date("2026-09-04"), statut: "active" },
+  { _id: 1005, etudiantId: 3, formationId: 101, dateInscription: new Date("2026-09-05"), statut: "active" },
+  { _id: 1006, etudiantId: 3, formationId: 105, dateInscription: new Date("2026-09-06"), statut: "active" },
+  { _id: 1007, etudiantId: 4, formationId: 104, dateInscription: new Date("2026-09-07"), statut: "active" },
+  { _id: 1008, etudiantId: 5, formationId: 108, dateInscription: new Date("2026-09-08"), statut: "active" },
+  { _id: 1009, etudiantId: 5, formationId: 101, dateInscription: new Date("2026-09-09"), statut: "active" },
+  { _id: 1010, etudiantId: 6, formationId: 107, dateInscription: new Date("2026-09-10"), statut: "active" },
+  { _id: 1011, etudiantId: 7, formationId: 103, dateInscription: new Date("2026-09-11"), statut: "active" },
+  { _id: 1012, etudiantId: 7, formationId: 104, dateInscription: new Date("2026-09-12"), statut: "active" },
+  { _id: 1013, etudiantId: 8, formationId: 105, dateInscription: new Date("2026-09-13"), statut: "active" },
+  { _id: 1014, etudiantId: 9, formationId: 106, dateInscription: new Date("2026-09-14"), statut: "active" },
+  { _id: 1015, etudiantId: 10, formationId: 108, dateInscription: new Date("2026-09-15"), statut: "active" }
+])
+4.ok
+
+Partie 3:
+1. db.etudiants.find()
+2. db.formations.find({prix: {$gt: 300}})
+3. db.formations.find({ categorie: "Programmation" })
+4. db.formations.updateOne({titre: 'MongoDB'}, {$set: {prix: 600}}) 
+5. db.inscriptions.deleteOne({_id: 1015})
+
+Partie 4:
+1. db.etudiants.aggregate([ {$group: {_id: null, nmretudiants: {$sum: 1}}}])
+2. db.formations.aggregate([ {$group: {_id: null, prixmoyen: {$avg: '$prix'}}}])
+3. db.formations.aggregate([ {$group: {_id: null, titre: '$titre', maxform: {$max: '$prix'}}}])
+4. db.inscriptions.aggregate([ {$group: {_id: '$formationId', nbrinsc: {$sum: 1}}} ])
+5. db.inscriptions.aggregate([ {$group: {_id: '$formationId', moynotes: {$avg: '$note'}}} ])
+6. db.inscriptions.aggregate([ {$group: {_id: '$formationId', nbrinsc: {$sum: 1}}}, {$sort: {nbrinsc: -1}} ])
+
+Partie 5:
+
+Partie 6:
+1. Le SQL c'est un langage de données structurés en table et le NoSQL c'est des données non structurés et généralement en dossier 
+2. un document imbriqué c'est lorsque on stock directement un autre document dans le premier. Et un document référence c'est lorqu'on utilise un id dans le document principal au lieu de mettre des données directement.
+3. En tant que outil NoSQL, il utilise moin de données et des données de format différents
+4. Il est préférable lorsque les données sont structurés et pas trop volumineux.

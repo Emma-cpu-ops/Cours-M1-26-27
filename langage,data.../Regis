@@ -1,0 +1,90 @@
+4. ACID, BASE et théorème de CAP
+- Indiquer si la base de données respecte principalement le modèle ACID ou BASE
+- Positionner la base de données selon le théorème de CAP
+- Justifier ce positionnement à partir de son architecture et de son fonctionnement
+
+Réponses:
+- La base de donnée Redis respecte principallement le modèle BASE (Basically Available, Soft state, Eventually consistent). 
+  note: en français, BASE signifie "Fondamentalement disponible, état souple, éventuellement cohérent". 
+  car Redis est conçus pour gérer des données rapidement grâce à la memoire RAM en sacrifiant la durabilité stricte (la sécurité) .
+
+- Selon le théorème de CAP, Redis se positionne de manière à privilégier la disponibilité (A) et la tolérance aux partitions (P) 
+  au détriment de la cohérence (C). Cela signifie que Redis peut continuer à fonctionner même en cas de partition réseau, mais 
+  les données peuvent ne pas être immédiatement cohérentes entre les nœuds.
+
+- Pour justifier ce positionnement, concernant son architechture, Redis est une base de données en mémoire qui utilise un modèle 
+  de données clé-valeur. Elle est conçue pour être extrêmement rapide et efficace, ce qui implique que certaines garanties de cohérence 
+  peuvent être compromises pour assurer la disponibilité et la tolérance aux partitions. 
+  Redis utilise des mécanismes tels que la réplication asynchrone et le partitionnement pour gérer les données distribuées, 
+  ce qui permet de maintenir la disponibilité même en cas de défaillance d'un nœud ou d'une partition réseau.
+
+
+
+5. Architecture distribuée
+Présenter les mécanismes proposés par la base de données concernant :
+La distribution des données
+Le partitionnement ou sharding
+La réplication
+La scalabilité horizontale et/ou verticale
+La résilience
+La tolérance aux pannes
+
+Réponses:
+- La distribution des données 
+Redis distribue ses données grâce à Redis Cluster. Il n'utilise pas de nœud central, mais un système de Hash Slots (ou compartiments de hachage). L'espace de stockage est découpé mathématiquement en 16 384 Hash Slots. Quand une clé est enregistrée (par exemple user:100), Redis applique un calcul (appelé CRC16 modulo 16 384) pour obtenir un nombre qui détermine dans quel "slot" (et donc sur quel serveur physique) la donnée doit aller. Les données sont réparties équitablement, évitant qu'un seul serveur ne s'asphyxie. 
+
+- Le partitionnement (Sharding)
+Celà consiste à repartir la bdd sur plusieurs serveurs. Grâce à Redis cluster, nous pouvons lier des serveurs pour cumuler leur mémoire vive.
+Donc, chaque machines devient un morceau qui prend en charge un groupe de hash slots. La force de Redis ici, c'est ce qu'on appelle le Live Resharding. Si notre besoin explose en termes d'audience, nous pouvons ajouter un nouveau serveur. Redis va alors déplacer une partie équitable des compartiments de données vers cette nouvelle machine de manière totalement transparente, sans aucune interruption de service.
+
+- La réplication
+C'est une architecture Master-Replica (anciennement Maître-Esclave). Chaque serveur Master (qui gère l'écriture) est secondé par un ou plusieurs serveurs Replicas, ce sont des clones pour chaques données. La réplication est asynchrone, en arrière-plan. Le Master valide l'action de l'utilisateur instantanément, puis envoie la copie au Replica une fraction de seconde plus tard. Les Replicas sont configurés en lecture seule, ce qui permet d'alléger la charge du Master.
+
+- La scalabilité (Horizontale vs Verticale)
+La scalabilité Verticale (Scale-up), on augmente la puissance du serveur (en ajoutant de la RAM). C'est simple, mais limité par les barrières physiques du matériel. La scalabilité horizontale (Scale-out) c'est la force de Redis Cluster. On ajoute simplement de nouveaux serveurs (nœuds) à la chaîne. Redis réorganise alors automatiquement la répartition des Hash Slots entre les anciens et les nouveaux serveurs sans couper l'application.  
+
+- La résilience et la Tolérance aux pannes
+Redis utilise un protocole d'auto-surveillance (appelé protocole Gossip). Tous les serveurs s'envoient des signaux (pings) en continu pour vérifier qu'ils sont vivants. Si un serveur Master tombe en panne, les autres Masters du réseau le détectent et votent instantanément pour promouvoir l'un des Replicas (le secours) en tant que nouveau Master. Ce processus automatique (le failover) prend quelques secondes et garantit la haute disponibilité du système. 
+
+
+
+6. Cas d’utilisation
+- Principaux domaines d’utilisation
+- Exemples d’applications, de projets ou d’entreprises utilisant cette base
+- Avantages et limites
+- Situations dans lesquelles cette base est recommandée
+- Situations dans lesquelles une autre technologie serait préférable
+- Modalités de rendu
+
+
+
+Réponses: 
+- Principaux domaines d’utilisation
+La mise en cache (Caching) : Soulager une base SQL lente en stockant temporairement en RAM les requêtes fréquentes.
+La gestion de sessions : Stocker les paniers d'achat ou l'état "connecté" d'un utilisateur sur un site à fort trafic.
+Les données en temps réel (Leaderboards) : Idéal pour les jeux vidéo en ligne ou le décompte des vues de vidéos de plateformes de streaming. 
+
+- Exemples d’entreprises utilisant Redis
+Twitter (X) / Instagram : Pour stocker les timelines et les fils d'actualité des utilisateurs afin qu'ils s'affichent instantanément.
+Netflix : Pour mémoriser où vous vous êtes arrêté dans votre série, sur n'importe quel appareil connecté.
+Uber : Pour traiter la géolocalisation en temps réel des chauffeurs disponibles.
+
+- Avantages et Limites
+Avantages:
+Vitesse stratosphérique : Réponses en microsecondes grâce au stockage 100 % RAM.
+Structures de données riches : Supporte nativement les listes, sets, et hashes, simplifiant le code.
+Haute disponibilité automatique : Résistance native aux pannes de serveurs.
+
+Limites:
+Coût de la RAM : La mémoire vive coûte beaucoup plus cher que l'espace disque dur traditionnel.
+Requêtes complexes limitées : Impossible de faire des jointures complexes comme en SQL.
+Données volatiles par défaut : Risque de perte de données en cas de crash si la persistance sur disque est mal réglée.
+
+- Situations dans lesquelles cette base est recommandée
+Regis est recommandé si:
+Le besoin d'une vitesse de réponse absolue (Temps réel): pour les plateformes d'enchère, les jeux vidéos en ligne, systeme de bourse.
+L'explosion du trafic sur des requêtes répétitives: un site d'actualité.
+La manipulation de données simples et volatiles: le panier temporaire d'un visiteur, les sessions, limité le nombre de requête par seconde.
+
+- Situations dans lesquelles une autre technologie serait préférable
+Préférer une autre technologie (comme PostgreSQL ou MongoDB) si les données sont hautement complexes, interconnectées, volumineuses (plusieurs Téraoctets qui ruineraient votre budget RAM) ou si vous exigez une sécurité financière ACID absolue où pas une seule transaction ne peut être perdue en cas de panne d'électricité.

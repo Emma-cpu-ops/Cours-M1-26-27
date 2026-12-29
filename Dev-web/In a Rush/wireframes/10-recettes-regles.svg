@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#CBD5E1" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="760" fill="#F1F5F9"/>
+  <text x="40" y="34" font-size="13" font-weight="700" fill="#475569" letter-spacing="0.08em">WIREFRAME 10 / 12 — RÈGLES DU JEU &amp; LIVRE DE RECETTES</text>
+  <text x="1240" y="34" font-size="12" fill="#64748B" text-anchor="end">In a Rush • Guide &amp; Recettes</text>
+
+  <!-- Browser Frame -->
+  <rect x="40" y="50" width="1200" height="670" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <path d="M 40 60 Q 40 50 50 50 L 1230 50 Q 1240 50 1240 60 L 1240 92 L 40 92 Z" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+  <circle cx="68" cy="71" r="6" fill="#94A3B8"/>
+  <circle cx="88" cy="71" r="6" fill="#94A3B8"/>
+  <circle cx="108" cy="71" r="6" fill="#94A3B8"/>
+  <rect x="140" y="59" width="820" height="24" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="160" y="75" font-size="12" fill="#64748B">https://inarush-game.web.app/guide</text>
+
+  <rect x="42" y="94" width="1196" height="624" fill="#F8FAFC"/>
+
+  <!-- Top Header -->
+  <rect x="42" y="94" width="1196" height="60" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="64" y="107" width="140" height="34" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.5"/>
+  <text x="134" y="128" font-size="12" font-weight="600" fill="#334155" text-anchor="middle">← Retour Menu</text>
+  <text x="228" y="131" font-size="18" font-weight="800" fill="#0F172A">Guide du Café &amp; Livre de Recettes</text>
+
+  <!-- Tabs -->
+  <rect x="780" y="106" width="424" height="36" rx="6" fill="#F1F5F9" stroke="#94A3B8"/>
+  <rect x="784" y="110" width="206" height="28" rx="4" fill="#334155"/>
+  <text x="887" y="128" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Livre de Recettes</text>
+  <text x="1096" y="128" font-size="12" font-weight="600" fill="#475569" text-anchor="middle">Rôles &amp; Commandes</text>
+
+  <!-- LEFT COLUMN: RÔLES & CONTRÔLES RÉSUMÉS -->
+  <rect x="64" y="176" width="376" height="516" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <text x="88" y="210" font-size="15" font-weight="800" fill="#0F172A">Rappel rapide des 2 rôles</text>
+
+  <rect x="88" y="228" width="328" height="114" rx="8" fill="#F8FAFC" stroke="#64748B"/>
+  <text x="106" y="254" font-size="13" font-weight="700" fill="#0F172A">1. Le Serveur (Salle)</text>
+  <text x="106" y="276" font-size="11" fill="#475569">• Prend les commandes aux tables [E]</text>
+  <text x="106" y="294" font-size="11" fill="#475569">• Surveille la jauge de patience client</text>
+  <text x="106" y="312" font-size="11" fill="#475569">• Récupère au passe-plat et sert à table</text>
+
+  <rect x="88" y="356" width="328" height="114" rx="8" fill="#F8FAFC" stroke="#64748B"/>
+  <text x="106" y="382" font-size="13" font-weight="700" fill="#0F172A">2. Le Barista (Comptoir)</text>
+  <text x="106" y="404" font-size="11" fill="#475569">• Lit la file des tickets de commandes</text>
+  <text x="106" y="422" font-size="11" fill="#475569">• Prépare boissons &amp; cuit les pâtisseries</text>
+  <text x="106" y="440" font-size="11" fill="#475569">• Dépose la commande prête au passe-plat</text>
+
+  <rect x="88" y="484" width="328" height="184" rx="8" fill="#FEFCE8" stroke="#64748B" stroke-dasharray="4 3"/>
+  <text x="106" y="510" font-size="12" font-weight="700" fill="#334155">Raccourcis clavier par défaut</text>
+  <text x="106" y="536" font-size="11" fill="#0F172A">[Z Q S D] / Flèches : Se déplacer</text>
+  <text x="106" y="558" font-size="11" fill="#0F172A">[E] ou [Espace] : Interagir / Prendre / Poser</text>
+  <text x="106" y="580" font-size="11" fill="#0F172A">[TAB] : Échanger de rôle en pleine partie</text>
+  <text x="106" y="602" font-size="11" fill="#0F172A">[Échap] : Mettre la partie en pause</text>
+  <text x="106" y="636" font-size="10" fill="#64748B">Durée d'une journée : 15 min • Astuce : servez</text>
+  <text x="106" y="652" font-size="10" fill="#64748B">vite pour maximiser les pourboires !</text>
+
+  <!-- RIGHT PANEL: RECIPE CARDS GRID -->
+  <rect x="462" y="176" width="754" height="516" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+  <text x="488" y="210" font-size="16" font-weight="800" fill="#0F172A">Recettes débloquées (Boissons &amp; Pâtisseries)</text>
+
+  <!-- Recipe 1 -->
+  <rect x="488" y="232" width="340" height="132" rx="8" fill="#F8FAFC" stroke="#334155" stroke-width="1.5"/>
+  <rect x="504" y="248" width="68" height="68" rx="6" fill="url(#diagHatch)" stroke="#475569"/>
+  <text x="538" y="286" font-size="10" font-weight="700" fill="#334155" text-anchor="middle">[Expresso]</text>
+  <text x="588" y="266" font-size="14" font-weight="800" fill="#0F172A">Expresso Classique</text>
+  <text x="588" y="286" font-size="11" fill="#475569">Temps : 4s • Gain : 8 €</text>
+  <text x="588" y="310" font-size="11" font-weight="600" fill="#334155">Grains Café → Machine Expresso</text>
+  <text x="504" y="344" font-size="10" fill="#64748B">Disponible dès la Journée #1</text>
+
+  <!-- Recipe 2 -->
+  <rect x="850" y="232" width="340" height="132" rx="8" fill="#F8FAFC" stroke="#334155" stroke-width="1.5"/>
+  <rect x="866" y="248" width="68" height="68" rx="6" fill="url(#diagHatch)" stroke="#475569"/>
+  <text x="900" y="286" font-size="10" font-weight="700" fill="#334155" text-anchor="middle">[Cappuccino]</text>
+  <text x="950" y="266" font-size="14" font-weight="800" fill="#0F172A">Cappuccino</text>
+  <text x="950" y="286" font-size="11" fill="#475569">Temps : 7s • Gain : 12 €</text>
+  <text x="950" y="310" font-size="11" font-weight="600" fill="#334155">Expresso + Lait moussé</text>
+  <text x="866" y="344" font-size="10" fill="#64748B">Disponible dès la Journée #1</text>
+
+  <!-- Recipe 3 -->
+  <rect x="488" y="382" width="340" height="132" rx="8" fill="#F8FAFC" stroke="#334155" stroke-width="1.5"/>
+  <rect x="504" y="398" width="68" height="68" rx="6" fill="url(#diagHatch)" stroke="#475569"/>
+  <text x="538" y="436" font-size="10" font-weight="700" fill="#334155" text-anchor="middle">[Latte]</text>
+  <text x="588" y="416" font-size="14" font-weight="800" fill="#0F172A">Café Latte Caramel</text>
+  <text x="588" y="436" font-size="11" fill="#475569">Temps : 9s • Gain : 15 €</text>
+  <text x="588" y="460" font-size="11" font-weight="600" fill="#334155">Expresso + Lait + Sirop Caramel</text>
+  <text x="504" y="494" font-size="10" fill="#64748B">Débloqué Journée #2</text>
+
+  <!-- Recipe 4 -->
+  <rect x="850" y="382" width="340" height="132" rx="8" fill="#F8FAFC" stroke="#334155" stroke-width="1.5"/>
+  <rect x="866" y="398" width="68" height="68" rx="6" fill="url(#diagHatch)" stroke="#475569"/>
+  <text x="900" y="436" font-size="10" font-weight="700" fill="#334155" text-anchor="middle">[Muffin]</text>
+  <text x="950" y="416" font-size="14" font-weight="800" fill="#0F172A">Muffin Chocolat Chaud</text>
+  <text x="950" y="436" font-size="11" fill="#475569">Temps : 10s • Gain : 14 €</text>
+  <text x="950" y="460" font-size="11" font-weight="600" fill="#334155">Pâte Muffin → Four (attention cuisson !)</text>
+  <text x="866" y="494" font-size="10" fill="#64748B">Débloqué Journée #3</text>
+
+  <!-- Recipe 5 (Locked Preview) -->
+  <rect x="488" y="532" width="702" height="136" rx="8" fill="#F1F5F9" stroke="#CBD5E1" stroke-dasharray="5 3"/>
+  <text x="839" y="592" font-size="14" font-weight="700" fill="#64748B" text-anchor="middle">🔒 Matcha Glacé &amp; Croissant Amandes</text>
+  <text x="839" y="616" font-size="12" fill="#64748B" text-anchor="middle">Débloqués automatiquement à la Journée #5 si la satisfaction dépasse 85 %</text>
+</svg>

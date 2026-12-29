@@ -1,0 +1,26 @@
+- KADJI YI TAGOUO Borman Junior Koddy
+  - introduction à vim
+- SPITERI Antoine
+  - microcontroleur, ordinateur, l'ouverture aux systemes embarqués open source
+- NGADI Hanael Deunov
+  - ROS 2 (middleware pour assembler différents programmes pour exécuter une tâche sur un hardware)
+- MARTIN Antoine
+  - les nouvelles méthodes d'authentification : vers la fin des mots de passe
+- Poncelet Amélien
+  - le QR code
+- GLASZIOU Jules
+  - cybersécurité avec les voitures connectées
+- CISSE Abdoulaye
+  - Apache HTTP server : rôle et fonctionnement
+- AWEKE Totchegbe
+  - l'évolution du stockage de masse, du stockage cloud
+- CHARAKA Abir
+  - communication entre les serveurs dans une architecture distribuée
+- DIALLO Marietou
+  - de la maquette au front : comment améliorer la discussion entre UX designer et développeur.ses
+- RADJI Abdel Halil
+  - l'impact des technologies numériques sur la gestion financière des entreprises internationales
+- AKA Grâce Ange Emmanuelle
+  - le serverless
+
+eden.touitou@mediaschool.me

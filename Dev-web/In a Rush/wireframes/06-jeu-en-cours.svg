@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <pattern id="diagHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#CBD5E1" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="gridTile" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="760" fill="#F1F5F9"/>
+  <text x="40" y="34" font-size="13" font-weight="700" fill="#475569" letter-spacing="0.08em">WIREFRAME 06 / 12 — ÉCRAN DE JEU PRINCIPAL (COOP 2 JOUEURS EN TEMPS RÉEL)</text>
+  <text x="1240" y="34" font-size="12" fill="#64748B" text-anchor="end">In a Rush • Partie 15 min</text>
+
+  <!-- Browser Frame -->
+  <rect x="40" y="50" width="1200" height="670" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+  <path d="M 40 60 Q 40 50 50 50 L 1230 50 Q 1240 50 1240 60 L 1240 92 L 40 92 Z" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+  <circle cx="68" cy="71" r="6" fill="#94A3B8"/>
+  <circle cx="88" cy="71" r="6" fill="#94A3B8"/>
+  <circle cx="108" cy="71" r="6" fill="#94A3B8"/>
+  <rect x="140" y="59" width="820" height="24" rx="12" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="160" y="75" font-size="12" fill="#64748B">https://inarush-game.web.app/play/RUSH-4829</text>
+
+  <!-- TOP HUD BAR -->
+  <rect x="42" y="94" width="1196" height="68" fill="#1E293B"/>
+
+  <!-- Timer (15 min = 1 day) -->
+  <rect x="58" y="106" width="210" height="44" rx="6" fill="#334155" stroke="#64748B"/>
+  <text x="72" y="123" font-size="10" font-weight="700" fill="#CBD5E1">JOURNÉE #4 • CHRONO</text>
+  <text x="72" y="142" font-size="16" font-weight="800" fill="#FFFFFF">09:42 / 15:00</text>
+  <rect x="188" y="130" width="68" height="8" rx="4" fill="#0F172A"/>
+  <rect x="188" y="130" width="44" height="8" rx="4" fill="#E2E8F0"/>
+
+  <!-- Score / Money / Satisfaction -->
+  <rect x="282" y="106" width="120" height="44" rx="6" fill="#334155" stroke="#64748B"/>
+  <text x="296" y="123" font-size="10" font-weight="700" fill="#CBD5E1">SCORE</text>
+  <text x="296" y="142" font-size="16" font-weight="800" fill="#FFFFFF">1 450 pts</text>
+
+  <rect x="414" y="106" width="120" height="44" rx="6" fill="#334155" stroke="#64748B"/>
+  <text x="428" y="123" font-size="10" font-weight="700" fill="#CBD5E1">RECETTE JOUR</text>
+  <text x="428" y="142" font-size="16" font-weight="800" fill="#FFFFFF">+ 185 €</text>
+
+  <rect x="546" y="106" width="136" height="44" rx="6" fill="#334155" stroke="#64748B"/>
+  <text x="560" y="123" font-size="10" font-weight="700" fill="#CBD5E1">SATISFACTION</text>
+  <text x="560" y="142" font-size="16" font-weight="800" fill="#FFFFFF">88 % ☺</text>
+
+  <!-- Active Roles + Swap Role Button -->
+  <rect x="704" y="106" width="330" height="44" rx="6" fill="#0F172A" stroke="#64748B"/>
+  <text x="718" y="124" font-size="11" font-weight="700" fill="#E2E8F0">J1 Karim : BARISTA</text>
+  <text x="718" y="141" font-size="11" font-weight="700" fill="#CBD5E1">J2 Léa : SERVEUR</text>
+  <rect x="876" y="113" width="146" height="30" rx="4" fill="#FFFFFF"/>
+  <text x="949" y="132" font-size="11" font-weight="800" fill="#0F172A" text-anchor="middle">⇄ Échanger [TAB]</text>
+
+  <!-- Pause / Settings -->
+  <rect x="1142" y="106" width="80" height="44" rx="6" fill="#334155" stroke="#64748B"/>
+  <text x="1182" y="133" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">❚❚ Pause</text>
+
+  <!-- ORDER QUEUE STRIP (TOP OF CANVAS) -->
+  <rect x="42" y="162" width="1196" height="58" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="60" y="195" font-size="11" font-weight="700" fill="#475569">COMMANDES EN COURS :</text>
+
+  <!-- Ticket 1 -->
+  <rect x="218" y="170" width="150" height="42" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+  <text x="230" y="187" font-size="11" font-weight="700" fill="#0F172A">#12 Table 2 : Expresso</text>
+  <rect x="230" y="196" width="124" height="7" rx="3" fill="#E2E8F0"/>
+  <rect x="230" y="196" width="94" height="7" rx="3" fill="#334155"/>
+
+  <!-- Ticket 2 -->
+  <rect x="380" y="170" width="166" height="42" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+  <text x="392" y="187" font-size="11" font-weight="700" fill="#0F172A">#13 Table 1 : Latte + Muffin</text>
+  <rect x="392" y="196" width="140" height="7" rx="3" fill="#E2E8F0"/>
+  <rect x="392" y="196" width="60" height="7" rx="3" fill="#64748B"/>
+
+  <!-- Ticket 3 (Urgent) -->
+  <rect x="558" y="170" width="150" height="42" rx="6" fill="#FEFCE8" stroke="#0F172A" stroke-width="2" stroke-dasharray="4 2"/>
+  <text x="570" y="187" font-size="11" font-weight="700" fill="#0F172A">#11 Table 3 : Cappuccino!</text>
+  <rect x="570" y="196" width="124" height="7" rx="3" fill="#E2E8F0"/>
+  <rect x="570" y="196" width="24" height="7" rx="3" fill="#0F172A"/>
+
+  <text x="1220" y="195" font-size="11" fill="#64748B" text-anchor="end">Commandes prises par le Serveur → visibles par le Barista</text>
+
+  <!-- GAME ARENA (2D PIXEL-ART GRID) -->
+  <rect x="42" y="220" width="1196" height="444" fill="url(#gridTile)"/>
+
+  <!-- LEFT ZONE: CUISINE / BARISTA -->
+  <rect x="64" y="238" width="420" height="408" rx="8" fill="#FFFFFF" fill-opacity="0.88" stroke="#64748B" stroke-width="2"/>
+  <rect x="64" y="238" width="420" height="28" rx="6" fill="#E2E8F0"/>
+  <text x="274" y="257" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">ZONE BARISTA (PRÉPARATION BOISSONS &amp; NOURRITURE)</text>
+
+  <!-- Equipment Left Wall -->
+  <rect x="86" y="286" width="90" height="74" rx="6" fill="url(#diagHatch)" stroke="#334155" stroke-width="1.5"/>
+  <text x="131" y="320" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">Machine</text>
+  <text x="131" y="334" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">Expresso 1</text>
+  <!-- Prep bar -->
+  <rect x="92" y="346" width="78" height="8" rx="4" fill="#FFFFFF" stroke="#475569"/>
+  <rect x="92" y="346" width="52" height="8" rx="4" fill="#334155"/>
+
+  <rect x="86" y="378" width="90" height="74" rx="6" fill="url(#diagHatch)" stroke="#334155" stroke-width="1.5"/>
+  <text x="131" y="412" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">Machine</text>
+  <text x="131" y="426" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">Expresso 2</text>
+
+  <rect x="86" y="470" width="90" height="74" rx="6" fill="url(#diagHatch)" stroke="#334155" stroke-width="1.5"/>
+  <text x="131" y="504" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">Four /</text>
+  <text x="131" y="518" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">Pâtisseries</text>
+
+  <rect x="86" y="562" width="180" height="64" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="176" y="598" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">[Réserve : Grains / Lait / Tasses]</text>
+
+  <!-- Player 1 Sprite (Barista) -->
+  <circle cx="268" cy="364" r="24" fill="#1E293B" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="268" y="368" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">J1</text>
+  <rect x="224" y="394" width="88" height="20" rx="10" fill="#1E293B"/>
+  <text x="268" y="408" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Barista (Karim)</text>
+
+  <!-- CENTRAL COUNTER / PASSE-PLAT -->
+  <rect x="424" y="286" width="60" height="338" rx="4" fill="#334155" stroke="#0F172A" stroke-width="2"/>
+  <text x="454" y="455" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" transform="rotate(-90 454 455)">COMPTOIR PASSE-PLAT (TRANSFERT →)</text>
+  <!-- Ready items on counter -->
+  <rect x="434" y="320" width="40" height="40" rx="6" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="454" y="344" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">[Café]</text>
+
+  <!-- RIGHT ZONE: SALLE CLIENTS / SERVEUR -->
+  <rect x="504" y="238" width="714" height="408" rx="8" fill="#FFFFFF" fill-opacity="0.88" stroke="#64748B" stroke-width="2"/>
+  <rect x="504" y="238" width="714" height="28" rx="6" fill="#E2E8F0"/>
+  <text x="861" y="257" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">ZONE SALLE &amp; SERVEUR (PRISE DE COMMANDE, JAUGE DE PATIENCE, SERVICE)</text>
+
+  <!-- Entrance Door (Bots arrive automatically) -->
+  <rect x="1136" y="294" width="82" height="106" rx="4" fill="#F1F5F9" stroke="#334155" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="1177" y="344" font-size="11" font-weight="700" fill="#334155" text-anchor="middle">ENTRÉE</text>
+  <text x="1177" y="360" font-size="10" fill="#64748B" text-anchor="middle">Clients auto</text>
+
+  <!-- Table 1 + Client + Order Bubble + Patience Gauge -->
+  <rect x="580" y="316" width="110" height="72" rx="8" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="635" y="356" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">Table 1</text>
+  <!-- Bot Client 1 -->
+  <circle cx="718" cy="352" r="18" fill="#CBD5E1" stroke="#334155" stroke-width="1.5"/>
+  <text x="718" y="356" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">Bot</text>
+  <!-- Order Bubble (no question, direct order) -->
+  <rect x="688" y="280" width="88" height="36" rx="8" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="732" y="302" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">[☕ + 🧁]</text>
+  <!-- Patience Bar beside client -->
+  <rect x="744" y="324" width="10" height="52" rx="4" fill="#E2E8F0" stroke="#475569"/>
+  <rect x="744" y="344" width="10" height="32" rx="4" fill="#334155"/>
+  <text x="760" y="355" font-size="9" fill="#475569">Patience</text>
+
+  <!-- Table 2 + Client waiting -->
+  <rect x="860" y="316" width="110" height="72" rx="8" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="915" y="356" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">Table 2</text>
+  <circle cx="998" cy="352" r="18" fill="#CBD5E1" stroke="#334155" stroke-width="1.5"/>
+  <text x="998" y="356" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">Bot</text>
+  <rect x="968" y="280" width="84" height="36" rx="8" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.5"/>
+  <text x="1010" y="302" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">[☕ Expresso]</text>
+  <rect x="1024" y="324" width="10" height="52" rx="4" fill="#E2E8F0" stroke="#475569"/>
+  <rect x="1024" y="330" width="10" height="46" rx="4" fill="#334155"/>
+
+  <!-- Table 3 + Urgent Client -->
+  <rect x="580" y="490" width="110" height="72" rx="8" fill="#F8FAFC" stroke="#475569" stroke-width="2"/>
+  <text x="635" y="530" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">Table 3</text>
+  <circle cx="718" cy="526" r="18" fill="#CBD5E1" stroke="#0F172A" stroke-width="2"/>
+  <text x="718" y="530" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">Bot!</text>
+  <rect x="688" y="454" width="84" height="36" rx="8" fill="#FEFCE8" stroke="#0F172A" stroke-width="2"/>
+  <text x="730" y="476" font-size="10" font-weight="700" fill="#0F172A" text-anchor="middle">[☕ Cappu.]</text>
+  <rect x="744" y="498" width="10" height="52" rx="4" fill="#E2E8F0" stroke="#0F172A"/>
+  <rect x="744" y="538" width="10" height="12" rx="2" fill="#0F172A"/>
+  <text x="760" y="544" font-size="9" font-weight="700" fill="#0F172A">Critique!</text>
+
+  <!-- Table 4 (Empty) -->
+  <rect x="860" y="490" width="110" height="72" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="915" y="530" font-size="11" fill="#64748B" text-anchor="middle">Table 4 (libre)</text>
+
+  <!-- Player 2 Sprite (Serveur) -->
+  <circle cx="546" cy="410" r="24" fill="#475569" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="546" y="414" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">J2</text>
+  <rect x="506" y="440" width="82" height="20" rx="10" fill="#475569"/>
+  <text x="547" y="454" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">Serveur (Léa)</text>
+
+  <!-- BOTTOM CONTROLS BAR -->
+  <rect x="42" y="664" width="1196" height="54" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="64" y="695" font-size="12" font-weight="700" fill="#334155">COMMANDES CLAVIER :</text>
+  <rect x="220" y="677" width="120" height="28" rx="4" fill="#F1F5F9" stroke="#94A3B8"/>
+  <text x="280" y="695" font-size="11" font-weight="600" fill="#0F172A" text-anchor="middle">[ZQSD] Déplacer</text>
+
+  <rect x="352" y="677" width="170" height="28" rx="4" fill="#F1F5F9" stroke="#94A3B8"/>
+  <text x="437" y="695" font-size="11" font-weight="600" fill="#0F172A" text-anchor="middle">[E] Prendre / Servir / Préparer</text>
+
+  <rect x="534" y="677" width="152" height="28" rx="4" fill="#F1F5F9" stroke="#94A3B8"/>
+  <text x="610" y="695" font-size="11" font-weight="600" fill="#0F172A" text-anchor="middle">[TAB] Échanger de rôle</text>
+
+  <text x="1216" y="695" font-size="11" fill="#64748B" text-anchor="end">Note : Bulle de commande directe sans dialogue de question</text>
+</svg>
